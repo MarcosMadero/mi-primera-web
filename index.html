@@ -2,48 +2,30 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Mi primera web</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    body {
-      background: #111;
-      color: white;
-      font-family: Arial;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      margin: 0;
-    }
+  <title>Mi Web</title>
 
-    .card {
-      text-align: center;
-      padding: 40px;
-      border: 1px solid #444;
-      border-radius: 12px;
-      background: #1e1e1e;
-    }
-
-    button {
-      margin-top: 20px;
-      padding: 10px 20px;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-  </style>
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
   <div class="card">
-    <h1>Hola Marcos 👋</h1>
-    <p>Tu web ya está online.</p>
+    <h1 id="titulo">Hola Marcos 👋</h1>
 
-    <button onclick="alert('Funciona perfecto 🚀')">
-      Click acá
+    <p>
+      Esta web usa HTML + CSS + JavaScript separados.
+    </p>
+
+    <button onclick="cambiarTexto()">
+      Cambiar texto
     </button>
   </div>
+
+  <!-- JavaScript -->
+  <script src="js/script.js"></script>
 
 </body>
 </html>
